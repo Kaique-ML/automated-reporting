@@ -1,0 +1,17 @@
+name: "Relatório Diário de Vendas"
+schedule: "0 7 * * 1-5"
+data_sources:
+  - type: postgresql
+    query: "SELECT * FROM vendas WHERE data = CURRENT_DATE - 1"
+sections:
+  - title: "Resumo Executivo"
+    type: kpi_cards
+  - title: "Vendas por Região"
+    type: bar_chart
+  - title: "Top 10 Produtos"
+    type: table
+distribution:
+  email:
+    - gestor@empresa.com
+    - diretoria@empresa.com
+  slack: "#relatorios-diarios"
