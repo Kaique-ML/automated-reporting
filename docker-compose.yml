@@ -20,7 +20,7 @@ services:
   airflow-webserver:
     <<: *airflow-common
     ports: ["8080:8080"]
-    command: webserver
+    command: bash -c "airflow db migrate && airflow users create --username admin --firstname Gabriel --lastname Kaique --role Admin --email portelsilvag@gmail.com --password admin || true && airflow webserver"
 
   airflow-scheduler:
     <<: *airflow-common

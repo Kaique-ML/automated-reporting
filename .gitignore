@@ -1,0 +1,15 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Airflow / Docker
+.env
+logs/
+airflow.db
+airflow.cfg
+webserver_config.py
+
+# Relatórios gerados
+reporters/*.pdf

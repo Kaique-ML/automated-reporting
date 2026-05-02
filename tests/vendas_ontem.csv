@@ -1,0 +1,81 @@
+produto,categoria,regiao,quantidade,receita,custo,vendedor,lucro,margem_pct
+Processador Ryzen 7,Periféricos,Centro-Oeste,2,3522.22,2160.2,Eduardo Rocha,1362.02,38.7
+Notebook Dell XPS,Computadores,Sul,13,13554.45,8679.98,Eduardo Rocha,4874.47,36.0
+Tablet iPad Air,Componentes,Centro-Oeste,15,8017.5,4756.18,Rafael Teixeira,3261.32,40.7
+Cooler Noctua,Periféricos,Centro-Oeste,30,95894.7,48378.08,Fernanda Alves,47516.62,49.6
+Hub USB-C Anker,Eletrônicos,Sul,29,144667.08,82624.07,Larissa Moura,62043.01,42.9
+Hub USB-C Anker,Componentes,Centro-Oeste,21,104339.13,61354.0,Fernanda Alves,42985.13,41.2
+Headset Sony WH,Eletrônicos,Norte,14,37525.46,16464.46,Tiago Correia,21061.0,56.1
+Mouse Logitech MX,Computadores,Sul,9,4881.15,2575.33,Ana Souza,2305.82,47.2
+Gabinete NZXT,Computadores,Nordeste,28,131635.84,60573.98,Tiago Correia,71061.86,54.0
+Tablet iPad Air,Componentes,Nordeste,9,39158.55,18351.41,Larissa Moura,20807.14,53.1
+Mouse Logitech MX,Periféricos,Norte,9,3741.12,2335.9,Helena Nunes,1405.22,37.6
+Notebook Dell XPS,Eletrônicos,Sul,3,4140.81,2015.7,Helena Nunes,2125.11,51.3
+Mouse Logitech MX,Componentes,Sul,1,1094.82,555.92,Gabriel Silva,538.9,49.2
+Notebook Dell XPS,Periféricos,Centro-Oeste,11,37091.12,20210.69,Sandra Borges,16880.43,45.5
+Tablet iPad Air,Armazenamento,Norte,13,24250.46,13242.04,Natalia Carvalho,11008.42,45.4
+Headset Sony WH,Computadores,Nordeste,21,16432.08,6818.01,Natalia Carvalho,9614.07,58.5
+Fonte Corsair 650W,Componentes,Nordeste,6,25602.78,12711.36,Gabriel Silva,12891.42,50.4
+Smartphone Samsung A55,Componentes,Norte,10,22474.4,9972.11,Ana Souza,12502.29,55.6
+Memória RAM 32GB,Componentes,Centro-Oeste,19,17726.81,7875.55,Vanessa Lopes,9851.26,55.6
+Placa de Vídeo RTX 4060,Armazenamento,Centro-Oeste,26,85545.98,54170.04,Gabriel Silva,31375.94,36.7
+Gabinete NZXT,Computadores,Sul,13,14634.75,5914.07,Sandra Borges,8720.68,59.6
+Tablet iPad Air,Armazenamento,Sul,10,19984.8,11712.19,Eduardo Rocha,8272.61,41.4
+Webcam Logitech C920,Computadores,Centro-Oeste,17,65798.33,31444.96,Bruno Lima,34353.37,52.2
+Placa de Vídeo RTX 4060,Armazenamento,Nordeste,17,70453.44,38237.96,Carlos Mendes,32215.48,45.7
+Webcam Logitech C920,Periféricos,Sul,14,56761.18,34886.1,Bruno Lima,21875.08,38.5
+Smartphone Samsung A55,Eletrônicos,Centro-Oeste,8,37757.2,18992.33,Marcos Ribeiro,18764.87,49.7
+Teclado Mecânico,Componentes,Nordeste,14,13674.22,6710.05,Kevin Andrade,6964.17,50.9
+Notebook Dell XPS,Componentes,Nordeste,10,4546.2,2334.15,Marcos Ribeiro,2212.05,48.7
+Memória RAM 32GB,Eletrônicos,Sudeste,5,4489.6,2507.28,Rafael Teixeira,1982.32,44.2
+"Monitor LG 27""",Eletrônicos,Centro-Oeste,10,26825.4,15633.27,Natalia Carvalho,11192.13,41.7
+Smartphone Samsung A55,Computadores,Centro-Oeste,24,7546.08,4699.34,Julia Ferreira,2846.74,37.7
+Tablet iPad Air,Armazenamento,Nordeste,14,41952.12,23204.59,Kevin Andrade,18747.53,44.7
+Tablet iPad Air,Armazenamento,Sul,7,18231.15,11401.42,Igor Pinto,6829.73,37.5
+Fonte Corsair 650W,Armazenamento,Centro-Oeste,3,14476.74,7765.65,Julia Ferreira,6711.09,46.4
+Webcam Logitech C920,Computadores,Sudeste,11,54285.88,27557.87,Bruno Lima,26728.01,49.2
+SSD 1TB Samsung,Computadores,Sul,28,27180.44,16132.86,Tiago Correia,11047.58,40.6
+SSD 1TB Samsung,Eletrônicos,Centro-Oeste,7,12586.49,5274.57,Carlos Mendes,7311.92,58.1
+Cooler Noctua,Computadores,Norte,21,97282.92,51458.04,Ana Souza,45824.88,47.1
+Notebook Dell XPS,Periféricos,Sudeste,6,7770.18,4740.85,Natalia Carvalho,3029.33,39.0
+Processador Ryzen 7,Computadores,Sul,15,8430.0,4756.75,Diana Costa,3673.25,43.6
+SSD 1TB Samsung,Armazenamento,Norte,16,61494.4,36287.18,Larissa Moura,25207.22,41.0
+"Monitor LG 27""",Computadores,Norte,9,33337.44,20995.17,Sandra Borges,12342.27,37.0
+Mouse Logitech MX,Computadores,Sudeste,23,20989.57,12702.31,Fernanda Alves,8287.26,39.5
+"Monitor LG 27""",Periféricos,Sul,17,81518.74,33576.73,Tiago Correia,47942.01,58.8
+Memória RAM 32GB,Computadores,Sudeste,28,139918.8,85516.38,Marcos Ribeiro,54402.42,38.9
+Mouse Logitech MX,Armazenamento,Norte,18,2116.26,1074.06,Kevin Andrade,1042.2,49.2
+Smartphone Samsung A55,Armazenamento,Sul,2,8540.16,5523.03,Eduardo Rocha,3017.13,35.3
+"Monitor LG 27""",Computadores,Norte,9,33967.71,16095.14,Bruno Lima,17872.57,52.6
+Mouse Logitech MX,Periféricos,Sudeste,8,32878.8,19249.46,Fernanda Alves,13629.34,41.5
+Gabinete NZXT,Computadores,Sul,16,21247.2,11479.62,Rafael Teixeira,9767.58,46.0
+Webcam Logitech C920,Armazenamento,Centro-Oeste,10,15488.7,7569.25,Gabriel Silva,7919.45,51.1
+SSD 1TB Samsung,Computadores,Norte,20,59235.2,34911.97,Rafael Teixeira,24323.23,41.1
+Notebook Dell XPS,Componentes,Centro-Oeste,1,1036.28,580.46,Diana Costa,455.82,44.0
+Webcam Logitech C920,Computadores,Norte,10,28274.6,15896.33,Rafael Teixeira,12378.27,43.8
+Processador Ryzen 7,Eletrônicos,Nordeste,11,44874.28,28465.48,Rafael Teixeira,16408.8,36.6
+Tablet iPad Air,Periféricos,Norte,28,70793.24,28808.1,Kevin Andrade,41985.14,59.3
+Headset Sony WH,Armazenamento,Centro-Oeste,4,11319.04,5009.79,Bruno Lima,6309.25,55.7
+SSD 1TB Samsung,Periféricos,Nordeste,20,7094.6,3672.38,Helena Nunes,3422.22,48.2
+"Monitor LG 27""",Armazenamento,Sudeste,19,11882.41,6192.0,Igor Pinto,5690.41,47.9
+Notebook Dell XPS,Computadores,Nordeste,28,100796.08,49303.01,Rafael Teixeira,51493.07,51.1
+SSD 1TB Samsung,Componentes,Centro-Oeste,22,98105.92,47325.17,Patricia Gomes,50780.75,51.8
+Placa de Vídeo RTX 4060,Periféricos,Norte,25,27993.25,13845.19,Marcos Ribeiro,14148.06,50.5
+Webcam Logitech C920,Armazenamento,Centro-Oeste,1,2268.17,1320.99,Julia Ferreira,947.18,41.8
+Hub USB-C Anker,Periféricos,Sudeste,28,123761.96,54083.35,Sandra Borges,69678.61,56.3
+Headset Sony WH,Armazenamento,Norte,4,11047.32,6060.04,Rafael Teixeira,4987.28,45.1
+Teclado Mecânico,Componentes,Norte,21,17931.27,9974.94,Ana Souza,7956.33,44.4
+Webcam Logitech C920,Periféricos,Sudeste,10,11581.3,5796.89,Eduardo Rocha,5784.41,49.9
+Processador Ryzen 7,Armazenamento,Centro-Oeste,13,40010.49,19739.85,Natalia Carvalho,20270.64,50.7
+Smartphone Samsung A55,Computadores,Sudeste,14,39859.82,20202.49,Marcos Ribeiro,19657.33,49.3
+Cooler Noctua,Periféricos,Sul,16,42621.92,19836.51,Sandra Borges,22785.41,53.5
+Webcam Logitech C920,Armazenamento,Centro-Oeste,3,3952.86,2457.1,Fernanda Alves,1495.76,37.8
+Webcam Logitech C920,Componentes,Sul,20,83336.4,33572.57,Vanessa Lopes,49763.83,59.7
+Webcam Logitech C920,Componentes,Nordeste,25,122314.5,53073.77,Marcos Ribeiro,69240.73,56.6
+Memória RAM 32GB,Computadores,Sul,2,5314.8,2923.26,Sandra Borges,2391.54,45.0
+Webcam Logitech C920,Periféricos,Sudeste,27,64614.78,27348.08,Igor Pinto,37266.7,57.7
+Hub USB-C Anker,Periféricos,Centro-Oeste,20,81348.6,52434.75,Igor Pinto,28913.85,35.5
+Cooler Noctua,Armazenamento,Sudeste,24,59958.72,28112.54,Tiago Correia,31846.18,53.1
+Fonte Corsair 650W,Armazenamento,Norte,20,5905.4,2462.33,Julia Ferreira,3443.07,58.3
+Gabinete NZXT,Periféricos,Norte,12,49585.32,25775.38,Otávio Freitas,23809.94,48.0
+Tablet iPad Air,Eletrônicos,Sul,8,24696.24,14652.99,Igor Pinto,10043.25,40.7
